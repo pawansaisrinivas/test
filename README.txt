@@ -66,6 +66,17 @@ Notes & checklist before submission
 - Prefer PostgreSQL for production; SQLite may be fine for assignment/demo if persistent storage is configured.
 - If you want, I can run the Railway CLI steps from here when you provide access or a Railway API key.
 
+Default admin credentials (for local testing)
+- Email: admin@gmail.com
+- Password: admin@123
+
+Admin access is predefined and kept separate from normal users.
+Signup now creates member accounts only, so no user can self-assign admin authority.
+
+To create the predefined admin account in your local database run:
+   npm run seed
+
+
 Commands I can run for you (if you grant access / provide tokens):
 - Create GitHub repo with `gh repo create` (requires GitHub CLI logged in) and push.
 - Deploy with `railway up` (requires Railway CLI logged in).

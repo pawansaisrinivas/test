@@ -113,31 +113,31 @@ export function Select({ className, ...props }: SelectHTMLAttributes<HTMLSelectE
 }
 
 const badgeStyles = {
-  neutral: "bg-slate-100 text-slate-700",
-  success: "bg-emerald-100 text-emerald-700",
-  warning: "bg-amber-100 text-amber-700",
-  danger: "bg-rose-100 text-rose-700",
-  sky: "bg-sky-100 text-sky-700",
-  violet: "bg-violet-100 text-violet-700",
-  amber: "bg-amber-100 text-amber-700",
-  emerald: "bg-emerald-100 text-emerald-700",
-  rose: "bg-rose-100 text-rose-700",
-  slate: "bg-slate-100 text-slate-700",
+  neutral: "bg-white/90 text-slate-800",
+  success: "bg-emerald-50 text-emerald-800",
+  warning: "bg-amber-50 text-amber-800",
+  danger: "bg-rose-50 text-rose-800",
+  sky: "bg-sky-50 text-sky-800",
+  violet: "bg-indigo-50 text-indigo-800",
+  amber: "bg-amber-50 text-amber-800",
+  emerald: "bg-emerald-50 text-emerald-800",
+  rose: "bg-rose-50 text-rose-800",
+  slate: "bg-slate-50 text-slate-800",
 };
 
 export type BadgeTone = keyof typeof badgeStyles;
 
 const accentBarStyles: Record<BadgeTone, string> = {
-  neutral: "bg-slate-400",
-  success: "bg-emerald-400",
-  warning: "bg-amber-400",
-  danger: "bg-rose-400",
-  sky: "bg-sky-400",
-  violet: "bg-violet-400",
-  amber: "bg-amber-400",
-  emerald: "bg-emerald-400",
-  rose: "bg-rose-400",
-  slate: "bg-slate-400",
+  neutral: "bg-gradient-to-r from-slate-300 to-slate-400",
+  success: "bg-gradient-to-r from-emerald-400 to-emerald-600",
+  warning: "bg-gradient-to-r from-amber-400 to-amber-600",
+  danger: "bg-gradient-to-r from-rose-400 to-rose-600",
+  sky: "bg-gradient-to-r from-sky-400 to-cyan-400",
+  violet: "bg-gradient-to-r from-indigo-400 to-violet-500",
+  amber: "bg-gradient-to-r from-amber-400 to-orange-500",
+  emerald: "bg-gradient-to-r from-emerald-400 to-emerald-600",
+  rose: "bg-gradient-to-r from-rose-400 to-rose-600",
+  slate: "bg-gradient-to-r from-slate-300 to-slate-500",
 };
 
 export function Badge({
@@ -191,8 +191,8 @@ export function StatCard({
   accent?: BadgeTone;
 }) {
   return (
-    <Card className="relative overflow-hidden p-5">
-      <div className={joinClasses("absolute inset-x-0 top-0 h-1.5", accentBarStyles[accent])} />
+    <Card className="relative overflow-hidden p-5 bg-gradient-to-br from-white to-slate-50">
+      <div className={joinClasses("absolute inset-x-0 top-0 h-1.5 rounded-b-md", accentBarStyles[accent])} />
       <p className="text-sm font-medium text-slate-500">{label}</p>
       <div className="mt-3 flex items-end justify-between gap-4">
         <p className="text-3xl font-semibold tracking-tight text-slate-950">{value}</p>

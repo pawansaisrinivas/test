@@ -8,6 +8,7 @@
     "start": "next start",
     "lint": "eslint",
     "test": "npm run lint && npm run build",
+    "seed": "node scripts/seed.js",
     "db:push": "prisma db push",
     "prisma:generate": "prisma generate"
   },

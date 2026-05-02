@@ -38,11 +38,7 @@ export default async function HomePage() {
 
           <div className="relative grid gap-12 lg:grid-cols-[1.12fr_0.88fr] lg:items-center">
             <div className="space-y-8">
-              <div className="flex flex-wrap items-center gap-3">
-                <Badge tone="sky">Railway-ready deployment</Badge>
-                <Badge tone="emerald">REST APIs</Badge>
-                <Badge tone="violet">Admin / Member access</Badge>
-              </div>
+              
 
               <div className="space-y-5">
                 <p className="inline-flex items-center gap-2 rounded-full border border-slate-200 bg-white px-4 py-2 text-sm font-medium text-slate-600 shadow-sm">

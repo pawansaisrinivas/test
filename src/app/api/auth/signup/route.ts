@@ -26,15 +26,12 @@ export async function POST(request: NextRequest) {
     return redirectWithError(request, "/signup", "An account with that email already exists.");
   }
 
-  const totalUsers = await db.user.count();
-  const role = totalUsers === 0 ? "ADMIN" : "MEMBER";
-
   const user = await db.user.create({
     data: {
       name: parsed.data.name,
       email: parsed.data.email.toLowerCase(),
       passwordHash: await bcrypt.hash(parsed.data.password, 12),
-      role,
+      role: "MEMBER",
     },
   });
 
